@@ -6,13 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 ## 📊 Upload Dashboard
 
-🚀 **Total Uploaded:** **223**
+🚀 **Total Uploaded:** **224**
 
 🟢 **Easy (56)**
 
 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜
 
-🟡 **Medium (107)**
+🟡 **Medium (108)**
 
 🟨🟨🟨🟨🟨⬜⬜⬜⬜⬜
 
@@ -40,9 +40,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 📂 **Repository:** LeetCode Solutions
 
-🧩 **Problems Uploaded:** 223
+🧩 **Problems Uploaded:** 224
 
-📅 **Last Updated:** 29 Nov 2026
+📅 **Last Updated:** 01 Dec 2026
 
 🤖 Auto Synced using **LeetHub v2**
 
