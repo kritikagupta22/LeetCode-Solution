@@ -6,13 +6,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 ## 📊 Upload Dashboard
 
-🚀 **Total Uploaded:** **234**
+🚀 **Total Uploaded:** **236**
 
 🟢 **Easy (57)**
 
 🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜
 
-🟡 **Medium (114)**
+🟡 **Medium (115)**
 
 🟨🟨🟨🟨🟨⬜⬜⬜⬜⬜
 
@@ -20,7 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 🟥🟥⬜⬜⬜⬜⬜⬜⬜⬜
 
-⚪ **Unknown (13)**
+⚪ **Unknown (14)**
 
 ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
 
@@ -28,11 +28,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 ## 📚 Recently Solved
 
+✔ Subsequence After One Replacement
 ✔ Shortest Path With At Most K Consecutive Identical Characters
 ✔ Create Grid With Exactly One Path
 ✔ Maximum Number Of Items From Sale Ii
 ✔ Maximum Number Of Items From Sale I
-✔ Minimum Operations To Sort A Permutation
 
 ---
 
@@ -40,9 +40,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 📂 **Repository:** LeetCode Solutions
 
-🧩 **Problems Uploaded:** 234
+🧩 **Problems Uploaded:** 236
 
-📅 **Last Updated:** 10 Dec 2026
+📅 **Last Updated:** 12 Dec 2026
 
 🤖 Auto Synced using **LeetHub v2**
 
