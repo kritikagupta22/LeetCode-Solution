@@ -320,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0090-subsets-ii) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0201-bitwise-and-of-numbers-range) |
+| [0672-bulb-switcher-ii](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -408,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/1140-stone-game-ii) |
@@ -636,6 +638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0210-course-schedule-ii) |
+| [0672-bulb-switcher-ii](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/1267-count-servers-that-communicate) |
@@ -659,6 +662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0210-course-schedule-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kritikagupta22/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
